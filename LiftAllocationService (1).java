@@ -292,4 +292,26 @@ What if separate LANs need to communicate across a city?
 MAN → WAN
 What if networks need to communicate across cities and countries? Give this in a seperate pdf .
 
+
+    LAN connects computers within one building or campus. But what if an organization has multiple offices in different parts of the same city?
+Imagine a college has three campuses:
+Campus A – Thandalam
+Campus B – Guindy
+Campus C – Taramani
+Each campus has its own LAN.
+Now, suppose a student at Campus A wants to access a server located at Campus B.
+The two campuses are geographically separated. A single local LAN cannot directly cover all these locations.
+We need a network infrastructure to connect these separate LANs across the city.
+
+
+    MAN can connect LANs across a city. But what if an organization has offices in different cities, states or countries?
+Imagine a bank has branches in:
+Chennai
+Bangalore
+Mumbai
+Delhi
+Singapore
+A metropolitan network limited to Chennai cannot connect all these locations.
+We need a network that can connect geographically distant networks across large geographical areas.
+
     /*
