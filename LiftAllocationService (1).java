@@ -261,3 +261,35 @@ public class LiftAllocationService {
         return !pendingRequests.isEmpty() || !nextFloors.isEmpty();
     }
 }
+
+
+/*
+
+Topic transition
+Reason the next topic is introduced
+Computer network → Components
+What building blocks are required to form a network?
+Components → Network devices
+What roles do the different networking devices perform?
+NIC → Network cables/transmission media
+How does a device physically or wirelessly connect?
+Repeater → Hub
+How can we connect multiple devices instead of just extending a link?
+Hub → Switch
+How can we avoid unnecessary forwarding and shared collision domains?
+Switch → Router
+How can devices in different IP networks communicate?
+Router → Gateway
+How does a host know where to send off-subnet traffic?
+Gateway → Firewall
+How do we control and secure traffic between networks?
+Firewall → Network classifications
+How can networks be classified by their coverage and purpose?
+PAN → LAN
+What if we need to connect more than an individual's personal devices?
+LAN → MAN
+What if separate LANs need to communicate across a city?
+MAN → WAN
+What if networks need to communicate across cities and countries? Give this in a seperate pdf .
+
+    /*
